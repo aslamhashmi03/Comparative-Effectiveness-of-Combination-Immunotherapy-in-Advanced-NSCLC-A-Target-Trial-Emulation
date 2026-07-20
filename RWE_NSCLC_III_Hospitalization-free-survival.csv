@@ -1,0 +1,501 @@
+patient_id,age,gender,insurance_type,icd10_dx,is_immuno_treated,months_to_hospitalization,hospitalization_event
+PT_0001,70,M,Commercial,C34.90,0,8.4,1
+PT_0002,65,M,Medicare FFS,C34.90,0,19.3,1
+PT_0003,72,F,Commercial,C34.90,1,14.1,1
+PT_0004,79,M,Medicare FFS,C34.90,1,36,0
+PT_0005,65,M,Medicare FFS,C34.90,1,5.3,1
+PT_0006,65,F,Medicare Advantage,C34.90,0,25.8,1
+PT_0007,79,F,Medicare FFS,C34.90,1,20.6,1
+PT_0008,73,F,Commercial,C34.90,1,7.7,1
+PT_0009,63,F,Commercial,C34.90,0,14.1,0
+PT_0010,71,F,Medicare FFS,C34.90,1,23.2,1
+PT_0011,63,F,Medicare FFS,C34.90,0,15.8,1
+PT_0012,63,F,Medicare FFS,C34.90,1,8.3,1
+PT_0013,68,F,Medicare Advantage,C34.90,0,16.2,1
+PT_0014,51,M,Commercial,C34.90,1,11.1,1
+PT_0015,53,F,Medicare Advantage,C34.90,1,27.5,1
+PT_0016,62,M,Medicare FFS,C34.90,1,4.9,1
+PT_0017,58,F,Medicare Advantage,C34.90,1,36,0
+PT_0018,69,M,Medicare FFS,C34.90,0,25.4,1
+PT_0019,59,F,Medicare Advantage,C34.90,0,4.6,1
+PT_0020,55,F,Medicare FFS,C34.90,0,14.4,0
+PT_0021,78,M,Medicare Advantage,C34.90,0,16.6,1
+PT_0022,65,M,Medicare FFS,C34.90,1,16,1
+PT_0023,67,M,Commercial,C34.90,0,5.1,1
+PT_0024,55,F,Medicare FFS,C34.90,1,36,0
+PT_0025,62,F,Medicare Advantage,C34.90,1,1,1
+PT_0026,67,M,Commercial,C34.90,1,10.5,1
+PT_0027,57,M,Medicare FFS,C34.90,0,14.8,1
+PT_0028,70,M,Commercial,C34.90,1,1,1
+PT_0029,62,M,Medicare Advantage,C34.90,1,2.9,1
+PT_0030,64,F,Medicare FFS,C34.90,0,20.3,1
+PT_0031,62,M,Medicare FFS,C34.90,1,14.9,1
+PT_0032,81,F,Medicare Advantage,C34.90,1,11.4,1
+PT_0033,66,F,Medicare FFS,C34.90,0,4.2,1
+PT_0034,58,F,Medicare FFS,C34.90,1,19.9,0
+PT_0035,73,M,Medicare FFS,C34.90,0,15.6,0
+PT_0036,57,F,Medicare Advantage,C34.90,0,11.5,1
+PT_0037,68,F,Medicare FFS,C34.90,0,1.6,1
+PT_0038,51,M,Commercial,C34.90,0,8.3,1
+PT_0039,56,F,Commercial,C34.90,0,8.6,0
+PT_0040,68,M,Commercial,C34.90,0,28,0
+PT_0041,72,F,Medicare Advantage,C34.90,1,32.7,1
+PT_0042,68,M,Medicare FFS,C34.90,1,32.6,1
+PT_0043,66,M,Medicare Advantage,C34.90,1,16.2,1
+PT_0044,64,F,Medicare FFS,C34.90,0,1.6,1
+PT_0045,55,F,Medicare FFS,C34.90,0,7.7,1
+PT_0046,61,F,Medicare FFS,C34.90,1,1,0
+PT_0047,63,F,Medicare FFS,C34.90,0,18.9,1
+PT_0048,75,M,Medicare Advantage,C34.90,0,35,1
+PT_0049,69,F,Medicare Advantage,C34.90,1,2.8,0
+PT_0050,52,M,Medicare FFS,C34.90,0,27.4,1
+PT_0051,69,F,Medicare FFS,C34.90,1,1,1
+PT_0052,63,M,Commercial,C34.90,1,7.6,1
+PT_0053,61,M,Medicare FFS,C34.90,0,19.6,1
+PT_0054,71,M,Medicare FFS,C34.90,0,22.9,1
+PT_0055,75,M,Medicare FFS,C34.90,1,9.4,1
+PT_0056,74,F,Medicare Advantage,C34.90,0,36,0
+PT_0057,60,F,Medicare Advantage,C34.90,0,18.2,1
+PT_0058,64,M,Medicare FFS,C34.90,1,7.8,1
+PT_0059,69,M,Medicare FFS,C34.90,0,24.8,1
+PT_0060,74,M,Medicare Advantage,C34.90,1,36,0
+PT_0061,63,F,Medicare Advantage,C34.90,1,36,0
+PT_0062,65,M,Medicare FFS,C34.90,0,1.7,1
+PT_0063,58,M,Commercial,C34.90,0,17,1
+PT_0064,57,F,Medicare FFS,C34.90,0,10.9,1
+PT_0065,73,F,Medicare FFS,C34.90,0,1.4,1
+PT_0066,77,M,Commercial,C34.90,0,3.9,1
+PT_0067,66,M,Medicare FFS,C34.90,1,11.2,1
+PT_0068,75,M,Medicare Advantage,C34.90,0,8.9,0
+PT_0069,69,F,Medicare FFS,C34.90,1,1.5,1
+PT_0070,61,M,Medicare FFS,C34.90,1,5.7,1
+PT_0071,69,F,Commercial,C34.90,1,6.2,1
+PT_0072,79,F,Medicare FFS,C34.90,1,14.6,1
+PT_0073,66,F,Commercial,C34.90,0,19,1
+PT_0074,79,M,Medicare FFS,C34.90,1,14.1,1
+PT_0075,46,M,Medicare FFS,C34.90,1,1.3,1
+PT_0076,73,M,Medicare FFS,C34.90,0,26.8,1
+PT_0077,67,F,Medicare Advantage,C34.90,0,15.4,1
+PT_0078,64,M,Medicare FFS,C34.90,1,33.8,1
+PT_0079,67,F,Commercial,C34.90,0,31.2,1
+PT_0080,51,M,Medicare FFS,C34.90,0,2.9,0
+PT_0081,65,F,Commercial,C34.90,0,1.2,1
+PT_0082,69,F,Medicare FFS,C34.90,0,3.8,1
+PT_0083,78,M,Commercial,C34.90,1,10,1
+PT_0084,62,F,Medicare Advantage,C34.90,1,5.6,1
+PT_0085,60,M,Medicare Advantage,C34.90,1,4.8,1
+PT_0086,62,M,Commercial,C34.90,0,36,0
+PT_0087,74,F,Medicare Advantage,C34.90,0,27.1,1
+PT_0088,69,M,Medicare Advantage,C34.90,0,10.3,1
+PT_0089,62,F,Medicare FFS,C34.90,0,1,1
+PT_0090,71,M,Medicare FFS,C34.90,0,24.9,1
+PT_0091,67,M,Commercial,C34.90,1,36,0
+PT_0092,74,M,Medicare Advantage,C34.90,0,1.7,1
+PT_0093,61,F,Medicare Advantage,C34.90,1,10.8,1
+PT_0094,64,M,Medicare FFS,C34.90,0,33.7,1
+PT_0095,63,M,Medicare FFS,C34.90,0,15.5,1
+PT_0096,55,F,Medicare FFS,C34.90,0,24.7,1
+PT_0097,69,F,Medicare Advantage,C34.90,1,36,0
+PT_0098,69,M,Medicare FFS,C34.90,1,7.6,1
+PT_0099,67,M,Medicare FFS,C34.90,1,14,1
+PT_0100,65,M,Medicare FFS,C34.90,0,7.9,1
+PT_0101,55,M,Medicare FFS,C34.90,0,5.3,1
+PT_0102,63,M,Medicare FFS,C34.90,1,1.4,0
+PT_0103,64,F,Medicare FFS,C34.90,0,20.8,1
+PT_0104,60,F,Medicare Advantage,C34.90,1,1,1
+PT_0105,65,F,Medicare FFS,C34.90,0,31.2,1
+PT_0106,70,M,Medicare FFS,C34.90,0,8.2,1
+PT_0107,82,F,Medicare FFS,C34.90,0,13.1,1
+PT_0108,68,M,Medicare FFS,C34.90,0,14,1
+PT_0109,69,M,Medicare FFS,C34.90,1,16.6,1
+PT_0110,66,M,Medicare FFS,C34.90,0,17,1
+PT_0111,51,F,Medicare Advantage,C34.90,0,3.8,1
+PT_0112,66,M,Medicare FFS,C34.90,0,10.1,1
+PT_0113,67,F,Medicare Advantage,C34.90,0,1.5,1
+PT_0114,86,M,Commercial,C34.90,1,7.1,1
+PT_0115,65,F,Medicare Advantage,C34.90,1,36,0
+PT_0116,69,F,Medicare FFS,C34.90,1,13.5,1
+PT_0117,66,M,Medicare FFS,C34.90,1,17.4,1
+PT_0118,57,F,Medicare FFS,C34.90,0,12.9,1
+PT_0119,76,F,Medicare FFS,C34.90,1,1,1
+PT_0120,73,M,Commercial,C34.90,0,9.9,1
+PT_0121,73,M,Medicare FFS,C34.90,0,14.1,1
+PT_0122,59,M,Medicare FFS,C34.90,1,5.2,1
+PT_0123,78,M,Medicare Advantage,C34.90,0,4.1,1
+PT_0124,55,M,Medicare Advantage,C34.90,1,36,0
+PT_0125,71,F,Medicare FFS,C34.90,0,9,0
+PT_0126,84,F,Medicare FFS,C34.90,1,34.7,0
+PT_0127,59,F,Medicare FFS,C34.90,1,36,0
+PT_0128,62,M,Medicare FFS,C34.90,1,6.1,1
+PT_0129,67,M,Medicare FFS,C34.90,1,36,0
+PT_0130,62,F,Medicare FFS,C34.90,1,4.8,1
+PT_0131,54,M,Medicare FFS,C34.90,0,9.2,0
+PT_0132,67,M,Medicare FFS,C34.90,1,36,0
+PT_0133,58,F,Medicare FFS,C34.90,0,13.2,1
+PT_0134,70,M,Medicare FFS,C34.90,1,36,0
+PT_0135,59,M,Medicare FFS,C34.90,1,18.5,1
+PT_0136,79,M,Medicare Advantage,C34.90,1,6.6,1
+PT_0137,60,F,Commercial,C34.90,0,1,0
+PT_0138,64,M,Medicare FFS,C34.90,0,1,1
+PT_0139,73,M,Medicare FFS,C34.90,1,1.7,1
+PT_0140,57,M,Medicare FFS,C34.90,0,1,1
+PT_0141,68,M,Medicare Advantage,C34.90,0,1.6,1
+PT_0142,77,M,Medicare Advantage,C34.90,0,5.8,1
+PT_0143,54,M,Medicare FFS,C34.90,1,34.6,1
+PT_0144,68,F,Commercial,C34.90,1,36,0
+PT_0145,69,M,Medicare FFS,C34.90,0,10.1,1
+PT_0146,73,M,Medicare FFS,C34.90,0,4.9,1
+PT_0147,57,F,Medicare Advantage,C34.90,0,36,0
+PT_0148,56,M,Commercial,C34.90,1,36,0
+PT_0149,71,M,Medicare Advantage,C34.90,1,31.2,1
+PT_0150,69,M,Commercial,C34.90,0,13.4,1
+PT_0151,69,M,Medicare FFS,C34.90,0,1.7,1
+PT_0152,69,F,Commercial,C34.90,0,5.9,1
+PT_0153,61,M,Medicare FFS,C34.90,1,6.3,1
+PT_0154,68,M,Commercial,C34.90,1,22.5,1
+PT_0155,69,F,Medicare FFS,C34.90,0,9.5,1
+PT_0156,61,M,Commercial,C34.90,0,17,1
+PT_0157,81,M,Medicare FFS,C34.90,0,36,0
+PT_0158,70,M,Medicare Advantage,C34.90,1,32.5,1
+PT_0159,57,M,Medicare FFS,C34.90,0,4.5,1
+PT_0160,72,F,Medicare Advantage,C34.90,1,1,1
+PT_0161,59,F,Medicare FFS,C34.90,1,1,1
+PT_0162,73,F,Medicare FFS,C34.90,0,7.4,1
+PT_0163,76,M,Medicare FFS,C34.90,0,33.3,1
+PT_0164,60,F,Medicare FFS,C34.90,0,17.5,1
+PT_0165,74,F,Commercial,C34.90,1,22.1,1
+PT_0166,70,F,Medicare FFS,C34.90,1,5.5,1
+PT_0167,73,M,Commercial,C34.90,1,8.5,1
+PT_0168,82,M,Medicare FFS,C34.90,1,36,0
+PT_0169,65,F,Medicare FFS,C34.90,0,24.1,1
+PT_0170,60,F,Medicare Advantage,C34.90,1,2.2,1
+PT_0171,59,M,Medicare Advantage,C34.90,1,12.3,1
+PT_0172,60,M,Medicare FFS,C34.90,0,1,1
+PT_0173,66,F,Medicare FFS,C34.90,1,14.4,1
+PT_0174,69,M,Medicare Advantage,C34.90,1,23.9,1
+PT_0175,69,F,Medicare FFS,C34.90,1,2.8,1
+PT_0176,73,F,Commercial,C34.90,1,7.5,1
+PT_0177,67,M,Commercial,C34.90,1,11.2,0
+PT_0178,78,F,Medicare Advantage,C34.90,1,36,0
+PT_0179,64,M,Medicare FFS,C34.90,0,8.5,0
+PT_0180,88,F,Medicare Advantage,C34.90,0,6.4,1
+PT_0181,72,M,Medicare FFS,C34.90,1,31.5,1
+PT_0182,60,M,Medicare FFS,C34.90,0,7.6,1
+PT_0183,58,F,Medicare FFS,C34.90,0,19.5,0
+PT_0184,70,M,Medicare FFS,C34.90,0,1,1
+PT_0185,65,F,Commercial,C34.90,0,1.2,1
+PT_0186,72,M,Medicare Advantage,C34.90,1,36,0
+PT_0187,70,F,Medicare Advantage,C34.90,1,18.9,1
+PT_0188,66,F,Medicare FFS,C34.90,0,15.5,1
+PT_0189,60,F,Medicare FFS,C34.90,0,15.9,1
+PT_0190,54,M,Medicare FFS,C34.90,0,6.3,1
+PT_0191,63,M,Commercial,C34.90,1,18.3,1
+PT_0192,73,M,Medicare FFS,C34.90,1,9.8,1
+PT_0193,68,F,Commercial,C34.90,0,14.2,1
+PT_0194,57,M,Medicare FFS,C34.90,1,6,1
+PT_0195,68,F,Medicare FFS,C34.90,1,4.7,0
+PT_0196,70,M,Medicare Advantage,C34.90,1,36,0
+PT_0197,59,F,Medicare FFS,C34.90,1,2.4,1
+PT_0198,68,F,Commercial,C34.90,0,1.8,1
+PT_0199,67,F,Commercial,C34.90,1,5.5,1
+PT_0200,57,M,Medicare FFS,C34.90,0,1,1
+PT_0201,69,M,Medicare FFS,C34.90,1,1,1
+PT_0202,71,F,Medicare FFS,C34.90,1,4.2,1
+PT_0203,75,M,Commercial,C34.90,1,36,0
+PT_0204,75,M,Medicare FFS,C34.90,1,7.3,1
+PT_0205,55,M,Medicare Advantage,C34.90,0,4.9,1
+PT_0206,59,F,Medicare Advantage,C34.90,1,19.2,1
+PT_0207,71,F,Medicare Advantage,C34.90,1,12.6,0
+PT_0208,71,M,Medicare FFS,C34.90,1,19.1,1
+PT_0209,71,F,Medicare Advantage,C34.90,0,1.8,1
+PT_0210,97,F,Commercial,C34.90,0,11.5,1
+PT_0211,71,M,Medicare FFS,C34.90,0,5.9,1
+PT_0212,76,M,Medicare FFS,C34.90,1,9.6,1
+PT_0213,74,F,Commercial,C34.90,1,36,0
+PT_0214,72,F,Medicare FFS,C34.90,0,26.2,1
+PT_0215,64,M,Commercial,C34.90,1,36,0
+PT_0216,73,F,Medicare FFS,C34.90,1,12,1
+PT_0217,60,F,Medicare FFS,C34.90,1,33.3,1
+PT_0218,65,F,Commercial,C34.90,1,14.2,1
+PT_0219,63,M,Medicare FFS,C34.90,1,15.1,1
+PT_0220,67,M,Medicare FFS,C34.90,1,5,1
+PT_0221,85,F,Medicare FFS,C34.90,0,8.3,1
+PT_0222,52,F,Medicare FFS,C34.90,1,4.5,1
+PT_0223,72,F,Medicare FFS,C34.90,1,8.9,1
+PT_0224,54,M,Medicare FFS,C34.90,1,36,0
+PT_0225,63,F,Commercial,C34.90,1,5.1,1
+PT_0226,75,F,Medicare FFS,C34.90,1,1.6,1
+PT_0227,67,M,Medicare Advantage,C34.90,0,5.4,1
+PT_0228,58,F,Medicare FFS,C34.90,0,12.2,0
+PT_0229,61,M,Medicare Advantage,C34.90,0,6.5,1
+PT_0230,72,F,Medicare FFS,C34.90,0,12.9,1
+PT_0231,61,F,Commercial,C34.90,1,36,0
+PT_0232,68,F,Medicare FFS,C34.90,1,36,0
+PT_0233,67,M,Medicare FFS,C34.90,0,6.6,1
+PT_0234,61,M,Medicare FFS,C34.90,0,2.6,0
+PT_0235,84,M,Medicare FFS,C34.90,1,32.4,0
+PT_0236,72,F,Medicare FFS,C34.90,0,2.2,1
+PT_0237,50,M,Medicare FFS,C34.90,1,3.6,0
+PT_0238,68,F,Commercial,C34.90,1,36,0
+PT_0239,61,F,Medicare FFS,C34.90,1,17,1
+PT_0240,73,M,Medicare FFS,C34.90,0,1,1
+PT_0241,60,F,Medicare Advantage,C34.90,0,14.5,1
+PT_0242,66,F,Medicare Advantage,C34.90,1,1,1
+PT_0243,71,F,Medicare FFS,C34.90,1,3,1
+PT_0244,73,F,Medicare FFS,C34.90,0,1,1
+PT_0245,57,F,Medicare FFS,C34.90,1,1,0
+PT_0246,64,M,Medicare Advantage,C34.90,0,5.2,1
+PT_0247,63,F,Medicare Advantage,C34.90,1,16.3,1
+PT_0248,61,M,Medicare FFS,C34.90,0,13,1
+PT_0249,81,M,Commercial,C34.90,1,36,0
+PT_0250,70,F,Commercial,C34.90,0,3.4,0
+PT_0251,56,F,Medicare FFS,C34.90,0,36,0
+PT_0252,74,F,Commercial,C34.90,0,8.5,1
+PT_0253,83,M,Medicare FFS,C34.90,0,16.3,1
+PT_0254,75,F,Medicare FFS,C34.90,1,1,1
+PT_0255,54,M,Medicare FFS,C34.90,1,28.8,1
+PT_0256,63,F,Medicare FFS,C34.90,0,1,1
+PT_0257,77,M,Medicare FFS,C34.90,0,9.9,1
+PT_0258,61,F,Commercial,C34.90,1,23.9,1
+PT_0259,70,F,Medicare FFS,C34.90,1,29.8,1
+PT_0260,73,M,Medicare FFS,C34.90,1,36,0
+PT_0261,59,M,Medicare FFS,C34.90,0,1,1
+PT_0262,66,F,Commercial,C34.90,0,6.9,1
+PT_0263,41,M,Medicare FFS,C34.90,1,8.7,1
+PT_0264,58,M,Medicare FFS,C34.90,0,1,1
+PT_0265,64,M,Medicare FFS,C34.90,1,36,0
+PT_0266,57,M,Medicare FFS,C34.90,0,8.6,1
+PT_0267,80,F,Commercial,C34.90,1,10.2,1
+PT_0268,55,F,Commercial,C34.90,0,32.2,1
+PT_0269,63,F,Medicare FFS,C34.90,1,36,0
+PT_0270,68,M,Commercial,C34.90,0,36,0
+PT_0271,78,M,Medicare Advantage,C34.90,1,30.9,0
+PT_0272,55,F,Commercial,C34.90,0,30.7,1
+PT_0273,76,F,Medicare FFS,C34.90,1,19.6,1
+PT_0274,67,M,Medicare FFS,C34.90,1,23.8,0
+PT_0275,59,M,Medicare FFS,C34.90,1,1.8,1
+PT_0276,70,M,Medicare Advantage,C34.90,1,17.3,1
+PT_0277,68,F,Medicare FFS,C34.90,1,27.2,1
+PT_0278,62,F,Medicare FFS,C34.90,1,4,1
+PT_0279,67,F,Medicare FFS,C34.90,0,6.8,1
+PT_0280,63,M,Medicare Advantage,C34.90,1,19.3,1
+PT_0281,67,F,Medicare FFS,C34.90,0,10.9,0
+PT_0282,72,M,Medicare Advantage,C34.90,0,2.3,0
+PT_0283,79,F,Commercial,C34.90,0,11.3,1
+PT_0284,57,M,Medicare FFS,C34.90,0,10.9,1
+PT_0285,84,M,Medicare Advantage,C34.90,1,7.7,1
+PT_0286,51,M,Medicare FFS,C34.90,1,27.6,0
+PT_0287,65,F,Commercial,C34.90,1,31.3,0
+PT_0288,71,F,Medicare FFS,C34.90,1,2.4,1
+PT_0289,69,F,Medicare Advantage,C34.90,0,4.2,1
+PT_0290,62,M,Commercial,C34.90,0,3,1
+PT_0291,65,M,Commercial,C34.90,0,1,1
+PT_0292,63,M,Medicare Advantage,C34.90,0,5.9,1
+PT_0293,62,M,Medicare FFS,C34.90,0,4.4,1
+PT_0294,73,M,Medicare Advantage,C34.90,0,36,0
+PT_0295,69,F,Commercial,C34.90,1,27.6,1
+PT_0296,61,M,Medicare FFS,C34.90,1,13.6,1
+PT_0297,74,F,Medicare FFS,C34.90,1,36,0
+PT_0298,69,F,Commercial,C34.90,1,26.1,1
+PT_0299,73,M,Medicare Advantage,C34.90,1,28.7,1
+PT_0300,72,F,Medicare Advantage,C34.90,0,13.8,1
+PT_0301,60,F,Medicare FFS,C34.90,1,7,1
+PT_0302,62,M,Medicare Advantage,C34.90,1,36,0
+PT_0303,72,F,Medicare FFS,C34.90,0,36,0
+PT_0304,71,M,Medicare Advantage,C34.90,0,29.7,1
+PT_0305,66,F,Medicare FFS,C34.90,1,9,1
+PT_0306,67,F,Medicare Advantage,C34.90,0,11.8,1
+PT_0307,77,F,Commercial,C34.90,1,36,0
+PT_0308,62,F,Medicare FFS,C34.90,1,26.6,1
+PT_0309,71,M,Commercial,C34.90,0,7,1
+PT_0310,65,F,Medicare FFS,C34.90,0,1,1
+PT_0311,65,M,Commercial,C34.90,0,9,1
+PT_0312,75,M,Medicare Advantage,C34.90,0,11,1
+PT_0313,73,M,Medicare FFS,C34.90,0,3.6,1
+PT_0314,73,M,Medicare Advantage,C34.90,1,3.9,1
+PT_0315,77,M,Commercial,C34.90,0,33.6,1
+PT_0316,67,F,Medicare FFS,C34.90,1,29.2,1
+PT_0317,72,F,Medicare FFS,C34.90,0,10.7,1
+PT_0318,64,F,Medicare Advantage,C34.90,1,1,1
+PT_0319,69,M,Commercial,C34.90,0,2,0
+PT_0320,65,F,Medicare Advantage,C34.90,0,21.9,1
+PT_0321,67,M,Medicare Advantage,C34.90,1,26.8,1
+PT_0322,71,M,Medicare FFS,C34.90,1,36,0
+PT_0323,60,F,Commercial,C34.90,0,4.5,1
+PT_0324,83,M,Medicare FFS,C34.90,1,5.9,1
+PT_0325,58,F,Medicare FFS,C34.90,0,36,0
+PT_0326,57,F,Medicare FFS,C34.90,0,2.3,0
+PT_0327,76,M,Medicare FFS,C34.90,0,8.7,1
+PT_0328,73,M,Medicare FFS,C34.90,0,36,0
+PT_0329,71,M,Medicare FFS,C34.90,1,1.2,1
+PT_0330,72,F,Medicare Advantage,C34.90,0,27.9,1
+PT_0331,66,F,Medicare FFS,C34.90,0,12.4,1
+PT_0332,59,M,Medicare FFS,C34.90,1,36,0
+PT_0333,67,M,Medicare FFS,C34.90,1,4.3,1
+PT_0334,61,M,Medicare FFS,C34.90,0,3.2,1
+PT_0335,74,F,Medicare FFS,C34.90,1,17.7,0
+PT_0336,65,M,Medicare FFS,C34.90,0,6.8,0
+PT_0337,60,F,Medicare Advantage,C34.90,1,3.1,1
+PT_0338,64,F,Medicare Advantage,C34.90,1,36,0
+PT_0339,70,M,Medicare Advantage,C34.90,1,3.8,0
+PT_0340,62,F,Medicare FFS,C34.90,0,28.1,0
+PT_0341,60,M,Medicare FFS,C34.90,0,36,0
+PT_0342,68,F,Commercial,C34.90,0,7.3,1
+PT_0343,68,F,Medicare FFS,C34.90,0,24.6,1
+PT_0344,62,M,Medicare FFS,C34.90,0,20.2,1
+PT_0345,63,M,Medicare FFS,C34.90,1,6.3,0
+PT_0346,68,M,Medicare FFS,C34.90,0,36,0
+PT_0347,55,M,Medicare FFS,C34.90,0,3.1,0
+PT_0348,55,M,Medicare FFS,C34.90,1,36,0
+PT_0349,61,M,Medicare FFS,C34.90,0,26.9,0
+PT_0350,65,M,Medicare FFS,C34.90,1,1,1
+PT_0351,69,F,Medicare Advantage,C34.90,0,26.3,1
+PT_0352,78,M,Medicare Advantage,C34.90,0,31.3,1
+PT_0353,73,F,Commercial,C34.90,0,1,1
+PT_0354,65,M,Medicare Advantage,C34.90,0,30.1,1
+PT_0355,66,M,Commercial,C34.90,1,8.1,0
+PT_0356,58,F,Medicare FFS,C34.90,0,10,1
+PT_0357,66,M,Medicare FFS,C34.90,1,21.4,0
+PT_0358,64,M,Medicare FFS,C34.90,0,36,0
+PT_0359,69,F,Medicare Advantage,C34.90,0,1,1
+PT_0360,60,M,Commercial,C34.90,1,11.4,1
+PT_0361,71,M,Medicare FFS,C34.90,0,16.3,1
+PT_0362,79,F,Commercial,C34.90,1,33.7,1
+PT_0363,66,M,Medicare FFS,C34.90,1,7.4,1
+PT_0364,70,F,Commercial,C34.90,1,12.5,1
+PT_0365,72,M,Medicare FFS,C34.90,1,25.4,1
+PT_0366,63,M,Medicare FFS,C34.90,0,6.2,1
+PT_0367,68,M,Medicare FFS,C34.90,0,22.8,1
+PT_0368,67,M,Medicare FFS,C34.90,0,4.6,1
+PT_0369,67,M,Medicare FFS,C34.90,1,36,0
+PT_0370,60,M,Medicare FFS,C34.90,1,22.6,1
+PT_0371,67,F,Commercial,C34.90,0,1,0
+PT_0372,70,M,Medicare FFS,C34.90,1,22,1
+PT_0373,78,F,Medicare FFS,C34.90,0,15.8,1
+PT_0374,74,M,Medicare Advantage,C34.90,1,11.9,1
+PT_0375,84,F,Medicare Advantage,C34.90,0,4.9,1
+PT_0376,60,F,Medicare FFS,C34.90,1,2.4,1
+PT_0377,73,F,Medicare FFS,C34.90,1,7.2,1
+PT_0378,68,M,Medicare FFS,C34.90,0,25.2,1
+PT_0379,84,F,Medicare FFS,C34.90,0,18.9,1
+PT_0380,60,M,Medicare Advantage,C34.90,0,2.2,1
+PT_0381,60,F,Medicare FFS,C34.90,0,19.6,1
+PT_0382,62,F,Medicare FFS,C34.90,0,20.5,1
+PT_0383,50,M,Medicare Advantage,C34.90,1,4.3,1
+PT_0384,62,M,Medicare FFS,C34.90,1,36,0
+PT_0385,60,F,Medicare FFS,C34.90,1,2.6,1
+PT_0386,68,M,Medicare FFS,C34.90,0,13.3,1
+PT_0387,69,M,Commercial,C34.90,1,29.5,0
+PT_0388,82,M,Medicare FFS,C34.90,1,26.8,1
+PT_0389,74,F,Commercial,C34.90,0,1.1,1
+PT_0390,62,F,Medicare FFS,C34.90,1,9.4,1
+PT_0391,59,M,Medicare FFS,C34.90,1,11.2,1
+PT_0392,70,F,Medicare Advantage,C34.90,0,1,1
+PT_0393,56,M,Commercial,C34.90,0,6,1
+PT_0394,81,M,Medicare Advantage,C34.90,0,1.6,1
+PT_0395,76,M,Commercial,C34.90,0,23.1,1
+PT_0396,63,M,Commercial,C34.90,1,7.5,1
+PT_0397,53,M,Medicare FFS,C34.90,1,23.5,1
+PT_0398,77,F,Medicare FFS,C34.90,1,36,0
+PT_0399,66,M,Medicare Advantage,C34.90,0,10.4,1
+PT_0400,76,F,Medicare FFS,C34.90,0,5,1
+PT_0401,54,M,Commercial,C34.90,1,1.7,1
+PT_0402,62,M,Commercial,C34.90,1,36,0
+PT_0403,67,M,Medicare FFS,C34.90,0,22.2,1
+PT_0404,67,M,Medicare FFS,C34.90,1,2.1,1
+PT_0405,63,M,Medicare Advantage,C34.90,1,20.1,1
+PT_0406,71,F,Medicare FFS,C34.90,0,1.1,1
+PT_0407,58,F,Commercial,C34.90,0,7.2,1
+PT_0408,65,M,Medicare FFS,C34.90,1,6.8,1
+PT_0409,67,F,Medicare Advantage,C34.90,0,3.7,1
+PT_0410,71,F,Medicare FFS,C34.90,0,4.6,1
+PT_0411,72,F,Medicare Advantage,C34.90,0,22.8,1
+PT_0412,58,F,Medicare FFS,C34.90,0,36,0
+PT_0413,54,F,Medicare FFS,C34.90,1,27,1
+PT_0414,77,F,Medicare FFS,C34.90,1,20.7,1
+PT_0415,69,F,Medicare Advantage,C34.90,0,5.4,1
+PT_0416,61,F,Commercial,C34.90,1,7,0
+PT_0417,79,M,Medicare FFS,C34.90,1,20,0
+PT_0418,67,F,Medicare FFS,C34.90,1,36,0
+PT_0419,76,F,Medicare FFS,C34.90,0,36,0
+PT_0420,67,M,Medicare Advantage,C34.90,0,13,1
+PT_0421,83,F,Medicare Advantage,C34.90,1,3.7,1
+PT_0422,81,M,Medicare FFS,C34.90,1,36,0
+PT_0423,65,M,Medicare FFS,C34.90,0,1.8,1
+PT_0424,74,F,Medicare FFS,C34.90,0,30.7,1
+PT_0425,72,F,Medicare FFS,C34.90,0,9.8,1
+PT_0426,77,M,Medicare FFS,C34.90,1,19.5,0
+PT_0427,59,M,Commercial,C34.90,1,26.6,1
+PT_0428,72,M,Medicare FFS,C34.90,0,13.7,1
+PT_0429,75,M,Medicare Advantage,C34.90,0,1,1
+PT_0430,52,F,Medicare FFS,C34.90,1,1,1
+PT_0431,57,M,Medicare FFS,C34.90,1,19.2,1
+PT_0432,50,F,Medicare Advantage,C34.90,0,17.5,1
+PT_0433,64,M,Medicare Advantage,C34.90,1,13.2,0
+PT_0434,72,M,Commercial,C34.90,1,36,0
+PT_0435,79,M,Medicare FFS,C34.90,0,11.3,1
+PT_0436,67,M,Medicare FFS,C34.90,1,36,0
+PT_0437,80,F,Medicare Advantage,C34.90,0,2.2,1
+PT_0438,55,F,Medicare FFS,C34.90,1,24.6,1
+PT_0439,53,F,Medicare FFS,C34.90,1,36,0
+PT_0440,66,F,Medicare FFS,C34.90,1,2.4,1
+PT_0441,70,M,Medicare FFS,C34.90,1,1,1
+PT_0442,66,F,Commercial,C34.90,0,2,1
+PT_0443,50,F,Medicare FFS,C34.90,1,2.1,1
+PT_0444,66,M,Medicare FFS,C34.90,1,30.4,1
+PT_0445,56,M,Medicare FFS,C34.90,0,19.3,1
+PT_0446,72,M,Medicare FFS,C34.90,1,12.5,1
+PT_0447,69,M,Medicare FFS,C34.90,1,6.6,1
+PT_0448,59,F,Medicare FFS,C34.90,0,10,1
+PT_0449,62,F,Medicare FFS,C34.90,1,28.3,1
+PT_0450,58,M,Commercial,C34.90,1,1,1
+PT_0451,66,M,Medicare FFS,C34.90,0,17.2,0
+PT_0452,74,F,Medicare FFS,C34.90,1,20.9,0
+PT_0453,59,M,Commercial,C34.90,0,25.6,1
+PT_0454,71,F,Medicare Advantage,C34.90,0,1,1
+PT_0455,62,F,Medicare FFS,C34.90,0,4,1
+PT_0456,60,M,Medicare FFS,C34.90,1,2.1,1
+PT_0457,66,M,Medicare FFS,C34.90,1,4.9,1
+PT_0458,58,M,Medicare Advantage,C34.90,0,1.5,1
+PT_0459,62,F,Commercial,C34.90,0,6.3,1
+PT_0460,57,M,Medicare Advantage,C34.90,1,1,1
+PT_0461,82,F,Medicare FFS,C34.90,0,25.9,1
+PT_0462,67,F,Medicare Advantage,C34.90,1,5.3,1
+PT_0463,61,M,Medicare FFS,C34.90,1,6.9,1
+PT_0464,68,M,Medicare FFS,C34.90,1,6.3,1
+PT_0465,66,M,Medicare FFS,C34.90,1,1.4,1
+PT_0466,65,M,Commercial,C34.90,0,33.7,0
+PT_0467,71,M,Medicare FFS,C34.90,1,29,1
+PT_0468,73,M,Medicare Advantage,C34.90,1,20.5,1
+PT_0469,62,F,Medicare FFS,C34.90,1,24.6,1
+PT_0470,62,F,Medicare FFS,C34.90,0,16.3,0
+PT_0471,64,F,Medicare FFS,C34.90,1,36,0
+PT_0472,48,F,Medicare FFS,C34.90,0,6.9,1
+PT_0473,54,M,Medicare Advantage,C34.90,0,14,1
+PT_0474,77,M,Medicare FFS,C34.90,0,17,1
+PT_0475,80,F,Medicare Advantage,C34.90,1,36,0
+PT_0476,65,F,Medicare Advantage,C34.90,1,17.3,1
+PT_0477,71,M,Commercial,C34.90,1,4.9,1
+PT_0478,69,F,Medicare FFS,C34.90,1,21.1,1
+PT_0479,91,M,Medicare FFS,C34.90,0,36,0
+PT_0480,75,M,Medicare FFS,C34.90,1,29.5,1
+PT_0481,65,M,Commercial,C34.90,0,36,0
+PT_0482,59,M,Commercial,C34.90,1,1.6,1
+PT_0483,54,M,Medicare FFS,C34.90,1,10.2,1
+PT_0484,68,F,Commercial,C34.90,1,36,0
+PT_0485,60,M,Medicare FFS,C34.90,1,19.3,1
+PT_0486,55,M,Medicare Advantage,C34.90,0,14.5,1
+PT_0487,61,F,Medicare FFS,C34.90,0,1,1
+PT_0488,58,M,Medicare Advantage,C34.90,1,10.1,1
+PT_0489,80,M,Medicare FFS,C34.90,0,36,0
+PT_0490,74,M,Commercial,C34.90,0,9.7,1
+PT_0491,66,M,Medicare Advantage,C34.90,0,7.9,1
+PT_0492,78,M,Medicare Advantage,C34.90,1,13.3,0
+PT_0493,67,M,Medicare FFS,C34.90,0,3.3,1
+PT_0494,60,M,Medicare FFS,C34.90,0,6.4,1
+PT_0495,79,M,Medicare FFS,C34.90,1,26.9,1
+PT_0496,71,M,Medicare FFS,C34.90,1,12.3,1
+PT_0497,58,M,Medicare FFS,C34.90,0,20.4,1
+PT_0498,65,M,Commercial,C34.90,0,7.5,1
+PT_0499,59,F,Medicare FFS,C34.90,0,24.2,1
+PT_0500,55,M,Medicare FFS,C34.90,0,26.6,1
